@@ -1,0 +1,11 @@
+{
+ "model": "MSDETR__ep2",
+ "mAP50": 0.9328,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "ms_detr_300 (scripts/train_ms_detr_300.sh)",
+ "init": "checkpoint.pth",
+ "epochs": 2,
+ "seed": 0,
+ "commit": "c015d65f57d87c7690af37026b0a693b320d5e01"
+}
